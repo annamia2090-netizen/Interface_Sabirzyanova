@@ -20,6 +20,7 @@ namespace Interface_Sabirzyanova
     /// </summary>
     public partial class MainWindow : Window
     {
+        public static MainWindow mainWindow;
         public MainWindow()
         {
             InitializeComponent();
